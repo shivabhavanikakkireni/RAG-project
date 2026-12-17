@@ -1,0 +1,12 @@
+#virtual environment
+myenv/
+lang/
+.lang/
+
+@secret API keys
+
+.env
+
+#python cache files
+__pycache__/
+*.pyc
